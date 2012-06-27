@@ -1,6 +1,6 @@
 ## Using a built version of BonsaiJS:
 
-```js
+```html
 <div id="movie"></div>
 
 <script src="bonsai.js"></script>
