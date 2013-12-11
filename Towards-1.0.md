@@ -21,7 +21,7 @@
 
 - Try a different attribute system (sproutcore-inspired) that does not need `Object.defineProperty` (Objects that contain “non-traditional” properties cannot be optimized by some JavaScript VMs).
 
-- Use karma for text execution
+- Use karma for test execution
 
 - Use a different testing framework: mocha, buster, …. Suggestions?
 
