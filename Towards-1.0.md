@@ -34,7 +34,9 @@
   > **da:** thought this might be too much for the first step, but maybe we should do it right now.
 
 2. Cut down the API to the bare minimum (images, transforms, opacity, animation, timings)
+3. Select / setup proper performance benchmarks / metrics we want to look at
 3. Introduce `requestAnimationFrame` for the renderer
+5. Automate collecting performance results
 4. Write the simple HTML-based “texture renderer”
 
   > **wk:** is it not an HtmlRenderer? textuer-renderer confuses me #2cents
