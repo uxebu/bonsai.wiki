@@ -21,9 +21,9 @@
 
 - Try a different attribute system (sproutcore-inspired) that does not need `Object.defineProperty` (Objects that contain “non-traditional” properties cannot be optimized by some JavaScript VMs).
 
-- Use karma for test execution
+- <del>Use karma for test execution</del>
 
-- Use a different testing framework: mocha, buster, …. Suggestions?
+- Use a different testing framework: mocha
 
 - optional object pooling? This requires API changes (no `new` etc.)
 
@@ -40,3 +40,5 @@
 4. Write the simple HTML-based “texture renderer”
 
   > **wk:** is it not an HtmlRenderer? textuer-renderer confuses me #2cents
+
+  > **da:** Yes, it’s an HtmlRenderer. The feature set will be small: Render rectangles with textures
