@@ -33,6 +33,7 @@
 
   > **da:** thought this might be too much for the first step, but maybe we should do it right now.
 
-2. Introduce `requestAnimationFrame` for the renderer
-3. Write the simple HTML-based “texture renderer”
+2. Cut down the API to the bare minimum (images, transforms, opacity, animation, timings)
+3. Introduce `requestAnimationFrame` for the renderer
+4. Write the simple HTML-based “texture renderer”
 
