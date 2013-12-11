@@ -1,0 +1,38 @@
+# Trimming the bonsai
+
+## Goals
+- better performance
+- better test coverage
+- better documentation (drawing APIs, internal/architectural APIs)
+- slimmer API: reduce duplication and features
+- offer a plugin API that allows to extend both the renderer and the runner
+
+## Ideas
+- Use `requestAnimationFrame` where possible
+
+- Use one global clock (`requestAnimationFrame`-based when possible) for *all* movies.
+
+  The clock should simply stop to run when not in use (no animations / timelines require it).
+  It should be able to bridge larger gaps with setTimeout.
+
+- Start really small: just offer images, transformations, opacity, and animations / tweens.
+
+- Try an HTML-based renderer using CSS3-3d-transforms for this basic feature set.
+
+- Try a different attribute system (sproutcore-inspired) that does not need `Object.defineProperty` (Objects that contain “non-traditional” properties cannot be optimized by some JavaScript VMs).
+
+- Use karma for text execution
+
+- Use a different testing framework: mocha, buster, …. Suggestions?
+
+- optional object pooling? This requires API changes (no `new` etc.)
+
+## Next Steps
+
+1. (Suggestion) implement the global clock. 
+
+  > **da:** thought this might be too much for the first step, but maybe we should do it right now.
+
+2. Introduce `requestAnimationFrame` for the renderer
+3. Write the simple HTML-based “texture renderer”
+
