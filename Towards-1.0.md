@@ -37,3 +37,4 @@
 3. Introduce `requestAnimationFrame` for the renderer
 4. Write the simple HTML-based “texture renderer”
 
+  > **wk:** is it not an HtmlRenderer? textuer-renderer confuses me #2cents
