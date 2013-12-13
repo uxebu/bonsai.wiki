@@ -17,13 +17,17 @@
 
 - Start really small: just offer images, transformations, opacity, and animations / tweens.
 
+  Background: we have the impression that the current set of features is vast, neither comprehensive nor consistent. Starting small and build up from there should make the situation better. In addition, many features make things slow.
+
 - Try an HTML-based renderer using CSS3-3d-transforms for this basic feature set.
 
 - Try a different attribute system (sproutcore-inspired) that does not need `Object.defineProperty` (Objects that contain “non-traditional” properties cannot be optimized by some JavaScript VMs).
 
 - <del>Use karma for test execution</del>
 
-- Use a different testing framework: mocha
+- Use a different testing framework: mocha + chai, run from grunt.
+
+  Running unit tests in node allows quicker test runs and easier re-execution on save. Integration tests can still be run in browser environments.
 
 - optional object pooling? This requires API changes (no `new` etc.)
 
